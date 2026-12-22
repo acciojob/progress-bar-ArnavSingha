@@ -1,5 +1,6 @@
 /*  your css code here. If applicable */
 
+
 * {
     box-sizing: border-box;
 }
@@ -26,22 +27,18 @@ body {
 
 .progress-line {
     position: absolute;
-    height: 4px;
-    background: #ddd;
     left: 18px;
     right: 18px;
+    height: 4px;
+    background: #ddd;
     top: 50%;
     transform: translateY(-50%);
 }
 
 .progress {
-    position: absolute;
-    height: 4px;
-    background: #3498db;
-    left: 18px;
-    top: 50%;
-    transform: translateY(-50%);
+    height: 100%;
     width: 0%;
+    background: #3498db;
     transition: width 0.3s ease;
 }
 
@@ -80,7 +77,8 @@ button {
     font-size: 15px;
 }
 
-button: disabled {
+button:disabled {
     background: #ccc;
     cursor: not-allowed;
 }
+
