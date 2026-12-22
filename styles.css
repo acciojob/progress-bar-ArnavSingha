@@ -1,1 +1,86 @@
 /*  your css code here. If applicable */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.progress-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    width: 350px;
+    max-width: 90%;
+    margin-bottom: 30px;
+}
+
+.progress-line {
+    position: absolute;
+    height: 4px;
+    background: #ddd;
+    left: 18px;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.progress {
+    position: absolute;
+    height: 4px;
+    background: #3498db;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+.circle {
+    width: 36px;
+    height: 36px;
+    border: 3px solid #ddd;
+    border-radius: 50%;
+    background: white;
+    color: #999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+    transition: border-color 0.3s ease;
+}
+
+.circle.active {
+    border-color: #3498db;
+    color: #3498db;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    background: #3498db;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button: disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
